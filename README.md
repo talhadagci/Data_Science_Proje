@@ -83,10 +83,3 @@ jupyter lab data_science.ipynb
 
 Notebook baştan sona sırayla çalıştırılmalıdır (**Kernel → Restart Kernel and Run All Cells**). KNNImputer ve Optuna adımları birkaç dakika sürebilir. TabNet, CUDA destekli bir GPU varsa onu otomatik kullanır.
 
-## Ekip
-
-| Rol | İsim |
-|---|---|
-| Data Architect & Quality Specialist | |
-| Classical & Tree-Based Model Specialist | |
-| TabNet & Comparative Analytics Specialist | |
