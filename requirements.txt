@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+lightgbm
+imbalanced-learn
+missingno
+sdv
+pytorch-tabnet
+optuna
