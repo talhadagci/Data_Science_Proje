@@ -6,11 +6,11 @@ Tabular Data Analysis & Classification Project — CDC BRFSS 2015
 
 **Team**
 
-| Name | Student ID |
-|---|---|
-| Talha Dağcı | 210254066 |
-| Ümit Yaşar Süpürgeci | 210254092 |
-| Mohamad Nour Haboush | 220254002 |
+| Name | Student ID | GitHub |
+|---|---|---|
+| Talha Dağcı | 210254066 | [@talhadagci](https://github.com/talhadagci) |
+| Ümit Yaşar Süpürgeci | 210254092 | [@Sprgc](https://github.com/Sprgc) |
+| Mohamad Nour Haboush | 220254002 | [@Mohamadhaboush](https://github.com/Mohamadhaboush) |
 
 ## Research question
 
